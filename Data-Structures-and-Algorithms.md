@@ -60,6 +60,36 @@ Again we have nested for loops. This time we're iterating over the `manatees` li
 
 Throughout the course, you can reference the [Big-O Cheat Sheet](https://www.bigocheatsheet.com/) to keep track of time complexities for many of the algorithms and data structures we study.
 
+If the Big-O Notation is denoted as O(2N^2+N+1) we can ignore 1 from the notation since as N tends to infinity, the value of 1 will become insignificant and negligible similar logic applies to N as well. Also 2 in 2N^2 is a constant and which will not change as the N increases so we can ignore 2, hence the final notation will be O(N^2).
+
+### Big-O Notation order of complexity:
+
+O(1) < O(log(N)) < O(N) < O(N log(N)) < O(N^2), O(N^3), O(N^4) < O(2^N) < O(N!) 
+
+Big-O notation refers only the worst case complexity.
+
+If the Big-O notation is something like O(M^2+N), we will not ignore N in this case, since M and N are two different variables and it always depends on size of the respective elements. Say suppose if M=2 and N=10, in this case, N > M and hence we cannot ignore N in the notation.
+
+## Logarithm:
+In computer science we always deal with binary logarithm which is log to the base 2. If we don't specify the base to the log, it means it is base 2. 
+
+16 = 2^4, if we double the left hand side value 32 the exponent of 2 will increase only by 1.
+
+Similarly, to find the largest number of 16 elements array, we do it in 4 iterations and if we double the number of elements to 32, we can the find the largest in 4+1 = 5 iterations or operations.
+
+log(16) base 2 = 4, log(32) base 2 = 5
+
+## Arrays:
+
+### 1. Static
+* The length of an array is predefined and cannot be changed. 
+ 
+* Say, we need to store an array of 64-bit numbers of length 3. For each number it requires 64/8 = 8 bytes = 8 memory slots. In one memory location we can store 8 bits. For the complete array it requires 8*3 = 24 back to back memory locations.  
+
+* Array = [1, 2, 5]. Suppose we want to read the value with index 2, system knows the first memory address of the array (say for example memory address = 3) and it will add 2*8 = 16 => 3+16 = 19 to read 5 which is the first memory location of the number 5. Here 2 is the index number and 8 is the number of bytes or memory slots used by each number.
+
+### 2. Dynamic
+
 ## Time Complexity of different data structures in python:
 https://wiki.python.org/moin/TimeComplexity
 
