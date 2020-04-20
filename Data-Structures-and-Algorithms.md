@@ -27,10 +27,10 @@ Most significant byte is stored to the left of the memory slots.
 
 In order to store a list of three 32-bit numbers say [1, 2, 3], we need 4 back to back memory slots for each number and in total we need 12 back to back memory slots.
 
-Even the variable or pointer is stored in a memory slot and it stores the memory address of the actual it is pointing to. 
+Even the variable or pointer is stored in a memory slot and it stores the memory address of the actual memory slots it is pointing to. 
 
 ## Big O Notation - O(n): 
-Is used to  describe the efficiency of the code.
+Is used to denote the efficiency of the code.
 
 #### Time Complexity:
 Since the time taken depends on size of the input in many cases, we cannot measure time complexity in seconds or milliseconds.
@@ -43,20 +43,20 @@ Ex: reading an element from the list by using index, whatever may be the size of
 
 **O(N):** Linear time complexity - As the size of the input increases, the execution time increases linearly.
 
-Space Efficiency
+#### Space Complexity:
 
 ### Calculating time efficiency using Big O Notation:
 Example 1
-We iterate over every `manatee` in the `manatees` list with the for loop. Since we're given that `manatees` has n elements, our code will take approximately O(n) time to run.
+We iterate over every `manatee` in the `manatees` list with the for loop. Since we're given that `manatees` has n elements, our code will take approximately O(N) time to run.
 
 Example 2
-We look at two specific properties of a specific `manatee`. We aren't iterating over anything - just doing constant-time lookups on lists and dictionaries. Thus the code will complete in constant, or O(1), time.
+We look at two specific properties of a specific `manatee`. We aren't iterating over anything - just doing constant-time lookups on lists and dictionaries. Thus the code will complete in constant time irrespective of the size of the input: O(1).
 
 Example 3
-There are two for loops, and nested for loops are a good sign that you need to multiply two runtimes. Here, for every `manatee`, we check every property. If we had 4 `manatees`, each with 5 properties, then we would need 5+5+5+5 steps. This logic simplifies to the number of `manatees` times the number of properties, or O(nm).
+There are two for loops, and nested for loops are a good sign that you need to multiply two run times. Here, for every `manatee`, we check every property. If we had 4 `manatees`, each with 5 properties, then we would need 5+5+5+5 steps. This logic simplifies to the number of `manatees` times the number of properties, or O(NM).
 
 Example 4
-Again we have nested for loops. This time we're iterating over the `manatees` list twice - every time we see a `manatee`, we compare it to every other `manatee's` age. We end up with O(nn), or O(n^2) (which is read as "n squared").
+Again we have nested for loops. This time we're iterating over the `manatees` list twice - every time we see a `manatee`, we compare it to every other `manatee's` age. We end up with O(NN), or O(N^2) (which is read as "N squared").
 
 Throughout the course, you can reference the [Big-O Cheat Sheet](https://www.bigocheatsheet.com/) to keep track of time complexities for many of the algorithms and data structures we study.
 
